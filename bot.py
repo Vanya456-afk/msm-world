@@ -1573,9 +1573,9 @@ def leave_club(m):
         clubs[name]["members"].remove(uid)
         if not clubs[name]["members"]:
             del clubs[name]
-    p["club"] = None    save_all()
+    p["club"] = None
+    save_all()
     bot.send_message(m.chat.id, "✅ Ты вышел из клуба!")
-
 # ==================== ТОП ====================
 @bot.message_handler(func=lambda m: m.text == "🏆 Топ" and m.chat.type == "private")
 def top_menu(m):
